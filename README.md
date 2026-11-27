@@ -31,16 +31,14 @@ class InceticideAyanami:
   </tr>
 </table>
 
----
-
 ## 01. Music & Distortion
 
 <table>
   <tr>
-    <td width="60%" valign="middle">
+    <td width="55%" valign="middle">
       <h3>Between strings and distortion.</h3>
-      <p>Guitarrista, baterista e compositor. A música é minha principal forma de expressão artística.</p>
-      <p>Influenciado pela sonoridade crua de Bleach e Incesticide, busco criar músicas com personalidade, distorção e melodias marcantes.</p>
+      <p>Guitarrista, baterista e compositor. A música é minha principal forma de expressão.</p>
+      <p>Influenciado pela sonoridade crua de Bleach e Incesticide, busco desenvolver minha própria identidade musical.</p>
       <h3>Minhas influências</h3>
       <ul>
         <li>Nirvana — Kurt Cobain</li>
@@ -51,8 +49,8 @@ class InceticideAyanami:
       </ul>
       <p><i>Music doesn't need to be perfect. It needs to be real.</i></p>
     </td>
-    <td width="40%" valign="middle">
-      <img src="./justme.png" width="420">
+    <td width="45%" valign="middle">
+      <img src="./justme.png" width="420" alt="Guitar">
     </td>
   </tr>
 </table>
@@ -63,13 +61,10 @@ class InceticideAyanami:
 
 <table>
   <tr>
-    <td width="40%" valign="middle">
-      <img src="./manga.png" width="420">
-    </td>
-    <td width="60%" valign="middle">
+    <td width="55%" valign="middle">
       <h3>Beyond the screen.</h3>
       <p>Estudante e entusiasta da programação, tecnologia e informática.</p>
-      <p>Gosto de explorar sistemas, desenvolver projetos e entender como as coisas funcionam.</p>
+      <p>Gosto de explorar sistemas, personalizar interfaces, desenvolver projetos e entender como as coisas funcionam.</p>
       <h3>Áreas de interesse</h3>
       <ul>
         <li>Programming & Development</li>
@@ -80,6 +75,9 @@ class InceticideAyanami:
       </ul>
       <p><i>Experiment. Understand. Create.</i></p>
     </td>
+    <td width="45%" valign="middle">
+      <img src="./manga.png" width="420" alt="Manga">
+    </td>
   </tr>
 </table>
 
@@ -89,9 +87,9 @@ class InceticideAyanami:
 
 <table>
   <tr>
-    <td width="60%" valign="middle">
+    <td width="55%" valign="middle">
       <h3>Unusual by nature.</h3>
-      <p>Admirador da cultura japonesa, do design alternativo e de obras que possuem identidade própria.</p>
+      <p>Admirador da cultura japonesa, do design alternativo e de obras com identidade própria.</p>
       <p>Minha identidade artística mistura a estranheza de Incesticide com a atmosfera introspectiva de Evangelion.</p>
       <h3>Minhas referências</h3>
       <ul>
@@ -99,13 +97,13 @@ class InceticideAyanami:
         <li>Chainsaw Man</li>
         <li>Captain Tsubasa</li>
         <li>Bocchi the Rock!</li>
+        <li>Kasane Teto</li>
         <li>Japanese Culture</li>
-        <li>Alternative Graphic Design</li>
       </ul>
       <p><i>Normality is overrated.</i></p>
     </td>
-    <td width="40%" valign="middle">
-      <img src="./birdbrain.png" width="420">
+    <td width="45%" valign="middle">
+      <img src="./birdbrain.png" width="420" alt="Birdbrain">
     </td>
   </tr>
 </table>
@@ -117,4 +115,3 @@ class InceticideAyanami:
 <p align="center">Music • Technology • Art</p>
 
 <p align="center"><i>Create noise, not perfection.</i></p>
-
