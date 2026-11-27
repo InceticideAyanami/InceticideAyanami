@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="./banner.png" width="65%">
+  <img src="./banner.png" width="100%" height="280">
 </p>
-
 # InceticideAyanami
 
 ## Sobre Mim
