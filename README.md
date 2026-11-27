@@ -1,16 +1,23 @@
-## Hi there 👋
+# InceticideAyanami
 
-<!--
-**InceticideAyanami/InceticideAyanami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre Mim
 
-Here are some ideas to get you started:
+```python
+class InceticideAyanami:
+    def __init__(self):
+        self.nome = "Naoto Benante"
+        self.pais = "Brasil"
+        self.interesses = ["Programação", "Música", "Design", "Games"]
+        self.instrumentos = ["Guitarra", "Bateria"]
+        self.bandas = ["Nirvana", "Foo Fighters", "Linkin Park"]
+        self.generos = ["Grunge", "Alternative Rock", "Nu Metal"]
+    def filosofia(self):
+        return "Prefiro o caos autêntico à perfeição artificial."
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou um estudante apaixonado por tecnologia, música e criatividade.
+Entre linhas de código e guitarras distorcidas, transformo ideias em projetos autorais.
+
+---
+
+*Create noise, not perfection.*
