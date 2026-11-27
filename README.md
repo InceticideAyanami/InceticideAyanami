@@ -21,3 +21,4 @@ Entre linhas de código e guitarras distorcidas, transformo ideias em projetos a
 ---
 
 *Create noise, not perfection.*
+<img align="right" src=".incesticide.jpg" width="300">
