@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner-pb.png" width="100%">
+</p>
+
 # InceticideAyanami
 
 ## Sobre Mim
