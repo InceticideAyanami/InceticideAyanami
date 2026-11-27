@@ -16,7 +16,7 @@ class InceticideAyanami:
 ```
 
 Sou um estudante apaixonado por tecnologia, música e criatividade.
-Entre linhas de código e guitarras distorcidas, transformo ideias em projetos autorais.
+Entre linhas de código e guitarras distorcidas, transformo ideias em projetos autorais. <img align="right" src="./incesticide.jpg" width="420">
 
 ---
 
