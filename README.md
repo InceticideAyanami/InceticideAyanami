@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" width="100%" height="420">
+  <img src="./banner1.png" width="100%"
 </p>
 # InceticideAyanami
 
